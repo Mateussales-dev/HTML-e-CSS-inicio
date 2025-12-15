@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+h2#titulo1{
+    color: blueviolet;
+}
+
+h2#titulo2{
+    color: brown;
+}
+
+.basico{
+    color: green;
+}
+
+.intermediario{
+    color:gold
+}
+
+.avancado{
+    color:red
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício009</title>
+</head>
+<body>
+    <h1>Imagem Dinâmica</h1>
+    <p>Aumente e diminua o navegador</p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="Imagens/Imagem-p.png" type="image/png">
+        <source media="(max-width: 1050px)" srcset="Imagens/Imagem-m.png" type="image/png">
+        <img src="Imagens/Imagem-g.png" alt="Imagem flexível">
+    </picture>
+    <h1>Reproduzindo Aúdio</h1>
+    <audio src="Musicas/musica.mp3" controls>
+    </audio>
+    <h1>Reproduzindo vídeo localmente</h1>
+    <video src="Videos/video.mp4" controls width="560" height="315" poster="Imagens/Imagem-m.png"></video>
+    <h1>Reproduzindo vídeo do YouTube</h1>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/FdE5G95B7Mg?si=yq79eGYE8n0ebWYF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</html>

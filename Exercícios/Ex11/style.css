@@ -1,0 +1,43 @@
+@charset_utf8;
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Dancing+Script&display=swap');
+
+
+*{
+    font-family: 'Caveat';
+    /*Use ou px ou em para tamanho de fonte*/
+    /*shorthand font: 
+        font-style-->font-weight-->font-size-->font-family
+    */
+}
+body {
+    background-image: linear-gradient(to bottom, #FFF8E3, #F3D7CA);
+    background-attachment: fixed;
+}
+main{
+    background-color: white;
+    width: 600px;
+    margin: auto;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px #8b7b73;
+}
+
+h1{
+    text-align: center;
+    color: #4f473d;
+    font-size: 40px;
+}
+
+h2{
+    text-align: left;
+    color: #574567;
+    font-size: 30px;
+}
+
+p{
+    text-align: justify;
+    color: black;
+    font-size: 24px;
+    text-indent: 30px;
+}
